@@ -1,3 +1,4 @@
+## Body for reserve
 ```json
 {
   "arrive_date": "2017-11-10",
