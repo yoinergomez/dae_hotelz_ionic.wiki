@@ -1,3 +1,8 @@
+## Parameters description for get rooms
+- Format date: YYYY-MM-dd  
+- city: DANE city code 
+- room_type: 'l' (luxury) or 's' (simple) 
+
 ## Body for reserve
 ```json
 {
